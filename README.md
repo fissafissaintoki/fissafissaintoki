@@ -8,6 +8,16 @@ and leaves evidence that it stayed inside an agreed boundary.
 
 ---
 
+## KYRON skills on Agensi
+
+Two trucks are booked at the same dock from 14:00–14:40 and 14:35–14:50. Dispatch needs both booking IDs and the five minutes they share. Paste a schedule into **Dock Appointment Conflict Check** to get that breakdown for each clash. [View the skill · $14.99](https://www.agensi.io/skills/kyron-dock-appointment-conflict-check)
+
+When two AI answers disagree, give **AI Answer Review** both answers and the source passage. It checks each claim against the text and suggests wording you can verify before sending. [View the skill · $14.99](https://www.agensi.io/skills/kyron-ai-answer-review)
+
+[Browse the KYRON shop on Agensi](https://www.agensi.io/creators/kyron)
+
+---
+
 ## How the projects fit together
 
 | Layer | Project | Role | Repository |
