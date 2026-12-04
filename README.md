@@ -1,90 +1,51 @@
 # Peter Fischer
 
-**AI operations for logistics and process work: governed workflows, verifiable artifacts, human accountability.**
+**AI operations for logistics and process work.**
 
-I come from temperature-controlled logistics: warehouse processes, picking, staffing constraints and cold chain risk.
-I build AI workflows for that kind of work. A workflow takes messy operational input, produces a defined work product,
-and leaves evidence that it stayed inside an agreed boundary.
+I build governed AI workflows that turn messy operational input into reviewable work products—with clear assumptions, verification steps, and human accountability.
 
----
+My perspective comes from temperature-controlled logistics: warehouse processes, picking, staffing constraints, and cold-chain risk. I explore how AI can support real operational work without hiding uncertainty or shifting responsibility away from people.
 
-## KYRON skills on Agensi
+## Start here
 
-Two trucks are booked at the same dock from 14:00–14:40 and 14:35–14:50. Dispatch needs both booking IDs and the five minutes they share. Paste a schedule into **Dock Appointment Conflict Check** to get that breakdown for each clash. [View the skill · $14.99](https://www.agensi.io/skills/kyron-dock-appointment-conflict-check)
+| Project | What it does | Status |
+|---|---|---|
+| [Prompterator](https://github.com/fissafissaintoki/operator-fischer-proof-of-work-demo) | Turns raw input into structured drafts and dossiers; independent model drafts are compared and contradictions are surfaced. | MVP / proof of work |
+| [KYRON](https://github.com/fissafissaintoki/Kyron-runtime-public) | Release evidence and assurance patterns for MCP servers and AI agents. | Public assurance repository |
+| [IntoKI OS](https://github.com/fissafissaintoki/gosseos-framework) | A framework for classifying work, selecting a working mode, and reviewing the resulting artifact. | Working framework |
+| [KnowledgeOS](https://github.com/fissafissaintoki/knowledgeOS-app) | An open-source knowledge OS for artifacts, canonical terms, and governance records. | Prototype |
 
-When two AI answers disagree, give **AI Answer Review** both answers and the source passage. It checks each claim against the text and suggests wording you can verify before sending. [View the skill · $14.99](https://www.agensi.io/skills/kyron-ai-answer-review)
-
-[Browse the KYRON shop on Agensi](https://www.agensi.io/creators/kyron)
-
----
-
-## How the projects fit together
-
-| Layer | Project | Role | Repository |
-|---|---|---|---|
-| Method | **IntoKI OS** (formerly GosseOS) | How work is classified, routed to a working mode, built and reviewed | [gosseos-framework](https://github.com/fissafissaintoki/gosseos-framework) |
-| Knowledge | **KnowledgeOS** | Registry for artifacts, canonical terms, drift reports and audit records | [knowledgeOS-app](https://github.com/fissafissaintoki/knowledgeOS-app) |
-| Application | **Prompterator** | Web app that turns raw input into structured artifacts and dossiers | [operator-fischer-proof-of-work-demo](https://github.com/fissafissaintoki/operator-fischer-proof-of-work-demo) |
-| Runtime | **KYRON** | Governed runtime and public release channel with verified releases | [Kyron-runtime-public](https://github.com/fissafissaintoki/Kyron-runtime-public) |
-
-The operating chain behind all four:
+**How the pieces connect:**
 
 ```text
-raw input → problem class → working mode → artifact → verification → reusable knowledge
+operational input → problem class → working mode → artifact → verification → reusable knowledge
 ```
 
----
+## What I work on
 
-## Evidence
+- Cold-chain and temperature-controlled warehouse operations
+- Picking processes, operational risk, and process audits
+- AI governance: assumptions, verification gates, and human approval
+- Durable, versioned outputs rather than answers that disappear in a chat
 
-What you can check in the repositories yourself:
+## Evidence in the repositories
 
-**Prompterator** (Python, OpenAI + Anthropic APIs, ReportLab)
-- Two models draft independently, then the drafts are merged. Contradictions are marked as assumptions instead of being silently resolved.
-- If a provider fails, the response says so. A partial run is never reported as a complete synthesis.
-- About 150 unit tests in `tests/`, run in GitHub Actions on every push and pull request.
-- A command safety gate for coding agents, with rules, test cases and a coverage report (`tools/command-safety-gate/`).
+- **Prompterator:** provider failures are reported rather than presented as completed synthesis; tests and a command-safety gate are included in the repository.
+- **KYRON:** release payload verification, tests, a documented trust model, and a read-only MCP endpoint for planning and metadata checks.
+- **KnowledgeOS:** artifact and source registries, canonical-term records, drift reports, and governance policies.
+- **IntoKI OS:** working-mode specifications, a governance gate, an artifact standard, and a logistics case study.
 
-**KYRON** (Python, GitHub Actions, MCP)
-- Release payloads are checked against generated manifests before deployment (`scripts/verify_release.py`, `schemas/`).
-- Tests for the release verification and the public offer (`tests/`).
-- A documented trust model, security policy and rights notice (`docs/TRUST_MODEL.md`, `SECURITY.md`, `RIGHTS.md`).
-- A read-only MCP endpoint for deterministic planning and metadata checks.
+See each repository for the implementation, current scope, and verification details.
 
-**KnowledgeOS** (YAML registry, Markdown records)
-- An artifact schema, a register of canonical and deprecated terms, and a source registry (`registry/`).
-- Dated proof runs, drift reports and audit records (`reports/`).
-- Release, risk and verification policies (`governance/`).
+## Principles
 
-**IntoKI OS** (Markdown specification, FastAPI and React workbench prototype)
-- Mode specifications, a governance gate and an artifact standard.
-- Logistics case: cold chain risk analysis (`cases/LOGISTICS_COLD_CHAIN_RISK_CASE.md`).
-- A workbench prototype with routing, integrity check and artifact registry (`workbench/`).
+1. **People own decisions.** AI can prepare and check; accountability stays with the human.
+2. **Claims need evidence.** A polished demo is not, by itself, proof.
+3. **Uncertainty stays visible.** Missing data, failed calls, and unverified assumptions should be explicit.
+4. **Work should be reusable.** Outputs should be reviewable artifacts, not just chat history.
 
----
+## Notes
 
-## Domain focus
+These are working prototypes and proof-of-work projects, not certified products. Prompterator is an MVP; its data-protection terms have not been legally reviewed, so please do not submit personal or confidential data. KYRON's public repository contains release and verification evidence; the private implementation is not published.
 
-- Cold chain and temperature-controlled warehousing
-- Picking processes, including a wearable picking concept with a risk assessment (GlowGlove)
-- Operational risk, process audits and decision support
-- Governance for AI use: assumptions, verification gates, human approval
-
----
-
-## Working principles
-
-1. **The human owns the result.** AI prepares and checks. It does not decide.
-2. **Claims need a baseline.** A polished demo alone is not proof.
-3. **Failures are reported.** Missing data, a failed model call or an unverified assumption is stated in the output.
-4. **Outputs outlive the chat.** Results are stored as versioned artifacts, not left in chat history.
-
----
-
-## Status
-
-These are working prototypes and proof-of-work projects, not certified products.
-Prompterator is an MVP: data protection terms have not been legally reviewed, so do not enter personal or confidential data.
-KYRON's public repository shows releases and verification evidence. The private implementation is not published.
-
-Languages: German, English
+I work in German and English. Questions and constructive feedback are welcome through the repositories.
