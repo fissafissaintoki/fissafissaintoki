@@ -13,7 +13,7 @@ My perspective comes from temperature-controlled logistics: warehouse processes,
 | [Prompterator](https://github.com/fissafissaintoki/operator-fischer-proof-of-work-demo) | Turns raw input into structured drafts and dossiers; independent model drafts are compared and contradictions are surfaced. | MVP / proof of work |
 | [KYRON](https://github.com/fissafissaintoki/Kyron-runtime-public) | Release evidence and assurance patterns for MCP servers and AI agents. | Public assurance repository |
 | [IntoKI OS](https://github.com/fissafissaintoki/gosseos-framework) | A framework for classifying work, selecting a working mode, and reviewing the resulting artifact. | Working framework |
-| [KnowledgeOS](https://github.com/fissafissaintoki/knowledgeOS-app) | An open-source knowledge OS for artifacts, canonical terms, and governance records. | Prototype |
+| [KnowledgeOS](https://github.com/fissafissaintoki/knowledgeOS-app) | A versioned registry for artifacts, canonical terms, and governance records. | Registry / prototype |
 
 **How the pieces connect:**
 
