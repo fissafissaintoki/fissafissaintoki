@@ -1,6 +1,8 @@
 # Peter Fischer · KYRON Operator
 
-Ich entwickle und betreibe KYRON. Als Operator lege ich den Auftrag fest, verteile Architektur, Umsetzung und Prüfung auf mehrere KI-Modelle und entscheide, welche Änderungen übernommen werden.
+KYRON ist eine modellunabhängige KI-Steuerungsarchitektur, die mehrere KI-Systeme koordiniert, ihre Ergebnisse überprüft und dem Menschen die Entscheidungshoheit lässt.
+
+Ich entwickle KYRON und lege für jeden Auftrag fest, welches Modell den Entwurf erstellt und welches ihn prüft. Bei widersprüchlichen Ergebnissen entscheide ich anhand der Belege, was übernommen wird.
 
 GitHub ist dabei mein gemeinsamer Arbeitsstand. Ein Lauf bezieht sich auf eine feste Commit-Version. Die Modelle können auf eigenen Branches arbeiten und Änderungen zur Prüfung vorlegen. Im Laufprotokoll sehe ich, welche Quelle eine Aussage stützt, wo sich die Modelle widersprechen und welcher Beitrag noch fehlt.
 
