@@ -2,7 +2,9 @@
 
 KYRON ist eine modellunabhängige KI-Steuerungsarchitektur, die mehrere KI-Systeme koordiniert, ihre Ergebnisse überprüft und dem Menschen die Entscheidungshoheit lässt.
 
-Ich entwickle KYRON und lege für jeden Auftrag fest, welches Modell den Entwurf erstellt und welches ihn prüft. Bei widersprüchlichen Ergebnissen entscheide ich anhand der Belege, was übernommen wird.
+**Wie lassen sich mehrere KI-Modelle koordinieren und ihre Ergebnisse gegenprüfen?** Ich trenne Entwurf, Prüfung und Freigabe. Ein typischer Fehler ist eine richtige Testaussage zur falschen Softwareversion. Stimmen zwei Modelle einer Freigabe zu, prüfe ich trotzdem, auf welche Version sich ihre Quellen beziehen.
+
+[Prüfbeispiel mit Originalbelegen auf GitHub](https://github.com/fissafissaintoki/Kyron-runtime-public#multi-model-orchestration-and-human-approval) · [KYRON von Operator Fischer](https://kyroncore.de/)
 
 GitHub ist dabei mein gemeinsamer Arbeitsstand. Ein Lauf bezieht sich auf eine feste Commit-Version. Die Modelle können auf eigenen Branches arbeiten und Änderungen zur Prüfung vorlegen. Im Laufprotokoll sehe ich, welche Quelle eine Aussage stützt, wo sich die Modelle widersprechen und welcher Beitrag noch fehlt.
 
